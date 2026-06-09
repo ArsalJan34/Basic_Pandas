@@ -78,3 +78,8 @@ print(df['Gender'].map({'Male':1, 'Female':0}))
 df['Male_Female'] = df['Gender'].map({'Male': 1, 'Female':0})
 
 print(df)
+
+# Removing or dropping an column
+df.drop('Male_Female',axis=1)
+print(df.head())
+
